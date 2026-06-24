@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# База данных
+*.db
+*.sqlite
+*.sqlite3
+
+# Файлы данных (кроме README и документации)
+*.csv
+*.xlsx
+*.xls
+media/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swo?
+
+# Кеши и логи
+*.log
+.pytest_cache/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Файлы окружения
+.env
+.env.local
+
+# Файлы отчётов / собранные бинарники
+*.pyc
+*.pyo
+.DS_Store
